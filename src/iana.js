@@ -429,6 +429,17 @@ module.exports = {
             },
         },
         {
+            name: "Go function",
+            scope: [
+                "entity.name.function.go",
+                "entity.name.function.support.go",
+                "entity.name.function.support.builtin.go",
+            ],
+            settings: {
+                foreground: blue0,
+            },
+        },
+        {
             name: "Object Property JS",
             scope: "meta.object-literal.key.js",
             settings: {
@@ -677,6 +688,7 @@ module.exports = {
         const: white0,
         builtinType: purple0,
         function: blue0,
+        "method:go": green0,
         variable: white0,
         property: lightBlue1,
         parameter: white0,

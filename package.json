@@ -2,7 +2,7 @@
 	"name": "iana",
 	"displayName": "Iana",
 	"description": "A color theme for VS Code based on Sublime Text's Mariana, forked from the Mariana Pro VS Code extension",
-	"version": "0.0.3",
+	"version": "0.0.4",
 	"publisher": "IVSOP",
 	"repository": "https://github.com/IVSOP/iana",
 	"engines": {
@@ -31,8 +31,8 @@
 	"scripts": {
 		"build": "gulp",
 		"package": "vsce package",
-        "install": "code --install-extension iana-0.0.1.vsix",
-        "publish": "cat token.txt && vsce publish"
+		"install": "code --install-extension iana-0.0.1.vsix",
+		"publish": "cat token.txt && vsce publish"
 	},
 	"dependencies": {
 		"gulp": "^5.0.0",
